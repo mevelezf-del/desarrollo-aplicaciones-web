@@ -1,0 +1,257 @@
+/* Paleta de colores y variables */
+:root {
+    --cafe-oscuro: #3e2723;
+    --cafe-medio: #5d4037;
+    --cafe-caramelo: #c89b6e;
+    --cafe-dorado: #e6c9a2;
+    --fondo-crema: #fbf7f2;
+    --texto-principal: #2e2421;
+    --texto-suave: #6c5a53;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--texto-principal);
+    background-color: #ffffff;
+    line-height: 1.65;
+}
+
+/* Navegación */
+.navbar-cafe {
+    background-color: var(--cafe-oscuro);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+
+.navbar-cafe .nav-link {
+    color: rgba(255, 255, 255, 0.88);
+    transition: color 0.25s ease;
+    font-weight: 500;
+}
+
+.navbar-cafe .nav-link:hover,
+.navbar-cafe .nav-link.active {
+    color: var(--cafe-dorado);
+}
+
+/* Encabezado principal (Hero) */
+.hero-header {
+    background: linear-gradient(135deg, #3e2723 0%, #6d4c41 55%, #8d6e63 100%);
+    padding: 4.5rem 1rem;
+    border-bottom: 5px solid var(--cafe-caramelo);
+}
+
+.hero-subtitle {
+    max-width: 680px;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.badge-dorado {
+    background-color: var(--cafe-caramelo);
+    color: #2c1a16;
+    font-size: 0.85rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: 50px;
+}
+
+/* Títulos de sección */
+.section-title {
+    color: var(--cafe-oscuro);
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--cafe-caramelo);
+    margin: 0.45rem auto 0;
+    border-radius: 2px;
+}
+
+.section-title-light {
+    color: #ffffff;
+}
+
+.texto-cafe {
+    color: var(--cafe-oscuro);
+}
+
+.texto-justificado {
+    text-align: justify;
+    color: var(--texto-principal);
+}
+
+.bg-crema {
+    background-color: var(--fondo-crema);
+}
+
+/* Sección Inicio */
+.inicio-card {
+    background-color: #ffffff;
+    border: 1px solid #eadfd3;
+    border-top: 4px solid var(--cafe-caramelo);
+    border-radius: 16px;
+}
+
+.destacado-box {
+    background-color: var(--fondo-crema);
+    border: 1px solid #e6d7c6;
+    border-radius: 12px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.destacado-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(62, 39, 35, 0.12);
+}
+
+/* Sección Quiénes Somos */
+.img-quienes {
+    border: 5px solid #ffffff;
+    max-height: 380px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Tarjetas de Servicios y Productos */
+.producto-card {
+    border: 1px solid #eadfd3;
+    border-top: 4px solid var(--cafe-medio);
+    border-radius: 14px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(62, 39, 35, 0.15) !important;
+}
+
+.badge-cafe {
+    background-color: #f0e3d3;
+    color: var(--cafe-oscuro);
+    font-weight: 600;
+}
+
+/* Video */
+.video-box {
+    background-color: var(--fondo-crema);
+    border: 1px solid #eadfd3;
+}
+
+.video-frame {
+    max-width: 720px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Botones personalizados */
+.btn-cafe {
+    background-color: var(--cafe-oscuro);
+    border-color: var(--cafe-oscuro);
+    color: #ffffff;
+    font-weight: 500;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-cafe:hover {
+    background-color: var(--cafe-medio);
+    border-color: var(--cafe-medio);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.btn-outline-cafe {
+    color: var(--cafe-oscuro);
+    border-color: var(--cafe-oscuro);
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.btn-outline-cafe:hover {
+    background-color: var(--cafe-oscuro);
+    color: #ffffff;
+}
+
+.btn-dorado {
+    background-color: var(--cafe-caramelo);
+    border-color: var(--cafe-caramelo);
+    color: #2c1a16;
+    font-weight: 600;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-dorado:hover {
+    background-color: var(--cafe-dorado);
+    border-color: var(--cafe-dorado);
+    color: #2c1a16;
+    transform: translateY(-2px);
+}
+
+.btn-social {
+    background-color: var(--fondo-crema);
+    border: 1px solid var(--cafe-caramelo);
+    color: var(--cafe-oscuro);
+    font-weight: 500;
+}
+
+.btn-social:hover {
+    background-color: var(--cafe-caramelo);
+    color: #2c1a16;
+}
+
+/* Aside: Promociones y Horarios */
+.aside-cafe {
+    background: linear-gradient(135deg, #4e342e 0%, #3e2723 100%);
+    color: #ffffff;
+}
+
+.aside-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(230, 201, 162, 0.35);
+    border-radius: 14px;
+}
+
+/* Footer */
+.footer-cafe {
+    background-color: #2a1815;
+    border-top: 3px solid var(--cafe-caramelo);
+}
+
+/* Media Queries para diseño responsivo */
+@media (max-width: 768px) {
+    .hero-header {
+        padding: 3rem 1rem;
+    }
+
+    .hero-header h1 {
+        font-size: 2.1rem;
+    }
+
+    .texto-justificado {
+        text-align: left;
+    }
+
+    .img-quienes {
+        max-height: 280px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-actions .btn {
+        width: 100%;
+        margin: 0.4rem 0 !important;
+    }
+
+    .section-title {
+        font-size: 1.55rem;
+    }
+}
